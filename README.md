@@ -2,7 +2,7 @@
 
 **Focus Areas:** Derivatives Pricing & Tail-Risk Modeling · Systematic Futures & Statistical Arbitrage · Convex Portfolio Optimization · Stochastic Simulation
 
-- **Prospective MS-QCF Candidate (Georgia Tech)** | Quantitative Research & Algorithmic Trading (`EPAT`)
+- **Prospective MS-QCF Candidate** | Quantitative Research & Algorithmic Trading (`EPAT`)
 - **Core Stack:** `Python` (`NumPy`, `SciPy`, `pandas`, `statsmodels`, `CVXPY`, `scikit-learn`), `Excel/VBA`, `Git`
 - **Connect:** [LinkedIn](https://linkedin.com) · [Email](mailto:jagteshwarsingh30@gmail.com)
 
